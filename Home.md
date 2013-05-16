@@ -1,7 +1,6 @@
 ## Gettings Started
-- [Installation Instructions](Installation-Instructions)
-- [Customization](Customization)
+- [Installation Instructions](wiki/Installation-Instructions)
+- [Customization](wiki/Customization)
 
 ## Contribute
-
-- [$ Donate](Donate)
+- [$ Donate](wiki/Donate)
