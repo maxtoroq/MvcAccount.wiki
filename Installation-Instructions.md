@@ -59,3 +59,27 @@ routes.MapCodeRoutes(
    }
 );
 ```
+
+### MvcAccount.AccountRepository
+Responsible for querying account information and persisting changes. The Find methods must return an instance of a public class with the following public properties:
+
+| Name	                             | Type
+| ---------------------------------- | -------------------
+| Disabled	                     | Boolean
+| Email	                             | String
+| EmailChangeTicketExpiration	     | Nullable<DateTime>
+| EmailVerificationTicketExpiration  | Nullable<DateTime>
+| EmailVerified	                     | Boolean
+| FailedSignInAttempts	             | Int32
+| FailedSignInAttemptWindowStar      | Nullable<DateTime>
+| Id                                 | Any type is allowed
+| LastSignIn                         | Nullable<DateTime>
+| Password                           | String
+| PasswordResetTicketExpiration      | Nullable<DateTime>
+| Username                           | String
+
+### MvcAccount.PasswordService
+Responsible for encrypting and comparing passwords. MvcAccount includes two implementations you can choose from:
+
+- [ClearTextPasswordService](http://maxtoroq.users.sourceforge.net/mvcaccount/library/?topic=html/T_MvcAccount_ClearTextPasswordService.htm): Use if passwords are stored in clear text.
+* [SqlMembershipProviderPasswordService](http://maxtoroq.users.sourceforge.net/mvcaccount/library/?topic=html/T_MvcAccount_Web_Security_SqlMembershipProviderPasswordService.htm): Provides SHA1 and MachineKey-based encryption, as implemented by [SqlMembershipProvider](http://msdn.microsoft.com/library/system.web.security.sqlmembershipprovider).
