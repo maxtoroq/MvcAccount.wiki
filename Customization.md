@@ -25,4 +25,4 @@ You can customize a specific view using a CSS class named like the view model, b
 ## Views
 MvcAccount includes all Razor views embedded as assembly resources. Embedded views can be individually overridden by files views in your project.
 
-To extract all views use the [Extract-Views](https://mvccoderouting.codeplex.com/wikipage?title=Extract-Views) command, using the same value of `baseRoute` for the `-ViewsDirectory` parameter.
+To extract all views use the [Extract-Views](https://mvccoderouting.codeplex.com/wikipage?title=Extract-Views) command, using the same value of `baseRoute` (used at [registration](Installation-Instructions#registration)) for the `-ViewsDirectory` parameter.
