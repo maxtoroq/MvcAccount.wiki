@@ -79,7 +79,7 @@ Responsible for querying account information and persisting changes. The Find me
 | EmailVerificationTicketExpiration  | Nullable<DateTime>
 | EmailVerified	                     | Boolean
 | FailedSignInAttempts	             | Int32
-| FailedSignInAttemptWindowStar      | Nullable<DateTime>
+| FailedSignInAttemptWindowStart     | Nullable<DateTime>
 | Id                                 | Any type is allowed
 | LastSignIn                         | Nullable<DateTime>
 | Password                           | String
