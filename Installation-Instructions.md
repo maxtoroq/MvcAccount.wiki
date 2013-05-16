@@ -23,7 +23,15 @@ void RegisterViewEngines(ViewEngineCollection engines) {
 }
 ```
 
-The `baseRoute` parameter can be anything you want.
+The `baseRoute` parameter can be anything you want, adjust the `loginUrl` accordingly:
+
+```xml
+<system.web>
+   <authentication mode="Forms">
+      <forms loginUrl="~/Account/SignIn" />
+   </authentication>
+</system.web>
+```
 
 ## Dependencies
 Before you can start using MvcAccount you must provide its dependencies. There are three ways to do this, you can use constructor injection for MvcAccount's controllers, you can set various resolver settings on [AccountConfiguration](http://maxtoroq.users.sourceforge.net/mvcaccount/library/?topic=html/Properties_T_MvcAccount_AccountConfiguration.htm) for each dependency, or you can just set [AccountConfiguration.DependencyResolver](http://maxtoroq.users.sourceforge.net/mvcaccount/library/?topic=html/P_MvcAccount_AccountConfiguration_DependencyResolver.htm).
