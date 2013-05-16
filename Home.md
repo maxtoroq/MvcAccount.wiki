@@ -1,1 +1,3 @@
-Welcome to the MvcAccount wiki!
+## Gettings Started
+- [Installation Instructions](Installation-Instructions)
+- [Customization](Customization)
