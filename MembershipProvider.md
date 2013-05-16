@@ -37,3 +37,5 @@ void RegisterRoutes(RouteCollection routes) {
    AccountConfiguration.ConfigurationResolver = () => MvcAccountConfig;
 }
 ```
+
+MvcAccount's `MembershipProvider` requires that you use the resolver properties for dependencies, see the [Installation Instructions](Installation-Instructions#dependencies) for more info.
