@@ -8,4 +8,5 @@
   - [0.9](http://maxtoroq.users.sf.net/mvcaccount/library/0.9/)
 
 ## Contribute
+- [Translations](wiki/Translations)
 - [$ Donate](wiki/Donate)
