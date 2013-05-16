@@ -91,3 +91,54 @@ Responsible for encrypting and comparing passwords. MvcAccount includes two impl
 
 - [ClearTextPasswordService](http://maxtoroq.users.sourceforge.net/mvcaccount/library/?topic=html/T_MvcAccount_ClearTextPasswordService.htm): Use if passwords are stored in clear text.
 * [SqlMembershipProviderPasswordService](http://maxtoroq.users.sourceforge.net/mvcaccount/library/?topic=html/T_MvcAccount_Web_Security_SqlMembershipProviderPasswordService.htm): Provides SHA1 and MachineKey-based encryption, as implemented by [SqlMembershipProvider](http://msdn.microsoft.com/library/system.web.security.sqlmembershipprovider).
+
+## Layout
+MvcAccount does not include a layout, you have to provide it. Most views require a `head` section to render the page `title`.
+
+```xml
+<!DOCTYPE html>
+<html>
+<head>
+    @RenderSection("head", required: false)
+</head>
+<body>
+    @RenderBody()
+</body>
+</html>
+```
+
+# SMTP
+You need to [configure an SMTP server](http://msdn.microsoft.com/library/w355a94k) so MvcAccount can send notification and verification emails:
+
+```xml
+<system.net>
+   <mailSettings>
+      <smtp from="noreply@example.com">
+         <network 
+            host="mail.example.com" 
+            userName="noreply@example.com" 
+            password="ThisIsNotARealPassword"/>
+      </smtp>
+   </mailSettings>
+</system.net>
+```
+
+## Languages
+MvcAccount is fully localized in several languages. The easiest way to view the pages using the preferred language setting of the user's browser is to set `uiCulture="auto"` on Web.config:
+
+```xml
+<system.web>
+   <globalization uiCulture="auto" />
+</system.web>
+```
+
+English (en) is the fallback language.
+
+## Custom error pages and status codes
+MvcAccount uses various 4xx status codes when an operation cannot be completed, while at the same time returning a view with a description of the error and possibly a form to retry the request. To prevent custom error pages from replacing the original response you need to set `existingResponse="PassThrough"` on Web.config:
+
+```xml
+<system.webServer>
+   <httpErrors existingResponse="PassThrough" />
+</system.webServer>
+```
