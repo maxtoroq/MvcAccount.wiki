@@ -124,7 +124,7 @@ You need to [configure an SMTP server](http://msdn.microsoft.com/library/w355a94
 ```
 
 ## Languages
-MvcAccount is fully localized in several languages. The easiest way to view the pages using the preferred language setting of the user's browser is to set `uiCulture="auto"` on Web.config:
+MvcAccount is fully localized in several languages. The easiest way to view the pages using the preferred language setting of the user's browser is to set `uiCulture="auto"` in Web.config:
 
 ```xml
 <system.web>
@@ -135,7 +135,7 @@ MvcAccount is fully localized in several languages. The easiest way to view the 
 English (en) is the fallback language.
 
 ## Custom error pages and status codes
-MvcAccount uses various 4xx status codes when an operation cannot be completed, while at the same time returning a view with a description of the error and possibly a form to retry the request. To prevent custom error pages from replacing the original response you need to set `existingResponse="PassThrough"` on Web.config:
+MvcAccount uses various 4xx status codes when an operation cannot be completed, while at the same time returning a view with a description of the error and possibly a form to retry the request. To prevent custom error pages from replacing the original response you need to set `existingResponse="PassThrough"` in Web.config:
 
 ```xml
 <system.webServer>
