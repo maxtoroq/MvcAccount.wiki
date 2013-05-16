@@ -1,4 +1,4 @@
-## Gettings Started
+## Getting Started
 - [Installation Instructions](wiki/Installation-Instructions)
 - [Customization](wiki/Customization)
 
