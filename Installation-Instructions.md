@@ -75,15 +75,15 @@ Responsible for querying account information and persisting changes. The Find me
 | ---------------------------------- | -------------------
 | Disabled	                     | Boolean
 | Email	                             | String
-| EmailChangeTicketExpiration	     | Nullable<DateTime>
-| EmailVerificationTicketExpiration  | Nullable<DateTime>
+| EmailChangeTicketExpiration	     | Nullable&lt;DateTime>
+| EmailVerificationTicketExpiration  | Nullable&lt;DateTime>
 | EmailVerified	                     | Boolean
 | FailedSignInAttempts	             | Int32
-| FailedSignInAttemptWindowStart     | Nullable<DateTime>
+| FailedSignInAttemptWindowStart     | Nullable&lt;DateTime>
 | Id                                 | Any type is allowed
-| LastSignIn                         | Nullable<DateTime>
+| LastSignIn                         | Nullable&lt;DateTime>
 | Password                           | String
-| PasswordResetTicketExpiration      | Nullable<DateTime>
+| PasswordResetTicketExpiration      | Nullable&lt;DateTime>
 | Username                           | String
 
 ### MvcAccount.PasswordService
