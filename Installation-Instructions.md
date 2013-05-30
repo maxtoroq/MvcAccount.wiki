@@ -2,7 +2,15 @@
 Using [MvcCodeRouting](http://mvccoderouting.codeplex.com/) you can register MvcAccount like this:
 
 ```csharp
+using System;
+using System.Web.Routing;
+using System.Web.Mvc;
 using MvcCodeRouting;
+
+void Application_Start() {
+   RegisterRoutes(RouteTable.Routes);
+   RegisterViewEngines(ViewEngines.Engines);
+}
 
 void RegisterRoutes(RouteCollection routes) {
 
