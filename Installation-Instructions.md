@@ -16,7 +16,7 @@ void RegisterRoutes(RouteCollection routes) {
 
    routes.MapCodeRoutes(
       baseRoute: "Account",
-      rootController: typeof(MvcAccount.Web.AccountController),
+      rootController: typeof(MvcAccount.AccountController),
       settings: new CodeRoutingSettings {
          EnableEmbeddedViews = true,
          Configuration = new MvcAccount.AccountConfiguration {
@@ -141,14 +141,5 @@ MvcAccount is fully localized in several languages. The easiest way to view the 
 ```
 
 English (en) is the fallback language.
-
-## Custom error pages and status codes
-MvcAccount uses various 4xx status codes when an operation cannot be completed, while at the same time returning a view with a description of the error and possibly a form to retry the request. To prevent custom error pages from replacing the original response you need to set `existingResponse="PassThrough"` in Web.config:
-
-```xml
-<system.webServer>
-   <httpErrors existingResponse="PassThrough" />
-</system.webServer>
-```
 
 ### Next: [Customization →](Customization)
