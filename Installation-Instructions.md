@@ -132,7 +132,7 @@ You need to [configure an SMTP server](http://msdn.microsoft.com/library/w355a94
 ```
 
 ## Languages
-MvcAccount is fully localized in several languages. The easiest way to view the pages using the preferred language setting of the user's browser is to set `uiCulture="auto"` in Web.config:
+MvcAccount is fully localized in several languages.Localized resources are available as separate satellite packages, see the [release notes](https://github.com/maxtoroq/MvcAccount/releases) for more information. The easiest way to view the pages using the preferred language setting of the user's browser is to set `uiCulture="auto"` in Web.config:
 
 ```xml
 <system.web>
