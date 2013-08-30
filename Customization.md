@@ -19,7 +19,7 @@ To use a colon after the label text use this:
 You can customize a specific view using a CSS class named like the view model, but hyphen-separated:
 
 ```css
-.MvcAccount-Web-Auth-SignInViewModel form > div > div:first-child { text-align: right; }
+.MvcAccount-Auth-SignInViewModel form > div > div:first-child { text-align: right; }
 ```
 
 ## Views
@@ -33,4 +33,4 @@ You can override individual resources, like error messages, display names, text 
 1. Create a resource file in `~/App_GlobalResources`.
 2. Set [AccountConfiguration.ResourceClassKey](http://maxtoroq.users.sourceforge.net/mvcaccount/library/?topic=html/P_MvcAccount_AccountConfiguration_ResourceClassKey.htm) to the name of the resource file, minus the culture and extension.
 
-For a list of resource names see [this](http://maxtoroq.users.sourceforge.net/mvcaccount/library/?topic=html/Properties_T_MvcAccount_Web_AccountResources.htm).
+For a list of resource names see [this](http://maxtoroq.users.sourceforge.net/mvcaccount/library/?topic=html/Properties_T_MvcAccount_AccountResources.htm).
