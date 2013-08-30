@@ -6,6 +6,7 @@
 ## Reference
 - [MvcAccount Class Library](http://maxtoroq.users.sf.net/mvcaccount/library/)
   - [0.9](http://maxtoroq.users.sf.net/mvcaccount/library/0.9/)
+  - [0.10](http://maxtoroq.users.sf.net/mvcaccount/library/0.10/)
 
 ## Contribute
 - [Translations](wiki/Translations)
