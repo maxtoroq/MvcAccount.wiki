@@ -98,7 +98,7 @@ Responsible for querying account information and persisting changes. The Find me
 Responsible for encrypting and comparing passwords. MvcAccount includes two implementations you can choose from:
 
 - [ClearTextPasswordService](http://maxtoroq.users.sourceforge.net/mvcaccount/library/?topic=html/T_MvcAccount_ClearTextPasswordService.htm): Use if passwords are stored in clear text.
-- [CryptoPasswordService (PBKDF2)](http://maxtoroq.users.sourceforge.net/mvcaccount/library/?topic=html/T_MvcAccount_Web_Helpers_CryptoPasswordService.htm): PBKDF2 hashing ([Recommended](http://brockallen.com/2012/10/19/password-management-made-easy-in-asp-net-with-the-crypto-api/))
+- [CryptoPasswordService](http://maxtoroq.users.sourceforge.net/mvcaccount/library/?topic=html/T_MvcAccount_Web_Helpers_CryptoPasswordService.htm): PBKDF2 hashing ([Recommended](http://brockallen.com/2012/10/19/password-management-made-easy-in-asp-net-with-the-crypto-api/))
 * [SqlMembershipProviderPasswordService](http://maxtoroq.users.sourceforge.net/mvcaccount/library/?topic=html/T_MvcAccount_Web_Security_SqlMembershipProviderPasswordService.htm): Provides SHA1 and MachineKey-based encryption, as implemented by [SqlMembershipProvider](http://msdn.microsoft.com/library/system.web.security.sqlmembershipprovider).
 
 ## Layout
