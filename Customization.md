@@ -2,24 +2,29 @@
 Use the [AccountConfiguration](http://maxtoroq.users.sourceforge.net/mvcaccount/library/?topic=html/Properties_T_MvcAccount_AccountConfiguration.htm) class to customize the behavior of MvcAccount. See the [Installation Instructions](Installation-Instructions#registration) for more info.
 
 ## CSS
-To use a 2 column tabular display for the forms use this CSS:
+You can use the following CSS for responsive horizontal form layout:
 
 ```css
 .MvcAccount form > div { display: table-row; }
-.MvcAccount form > div > div { display: table-cell; padding: .2em .5em; }
-.MvcAccount form > div.buttons > div { padding-top: 1em; }
-```
-
-To use a colon after the label text use this:
-
-```css
+.MvcAccount form > div > div { display: table-cell; padding: 0 10px 15px 10px; }
+.MvcAccount form > div > div:first-child { text-align: right; }
 .MvcAccount form label[for]:after { content: ":"; }
+.MvcAccount form .form-control { display: inline-block; width: auto; }
+.MvcAccount form .btn-primary { margin-right: 5px; }
+
+@media (max-width: 767px) {
+   .MvcAccount form .form-group { margin-bottom: 15px; }
+   .MvcAccount form > div { display: block; }
+   .MvcAccount form > div > div { display: block; padding: 0; }
+   .MvcAccount form > div > div:first-child { text-align: left; }
+   .MvcAccount form > div.buttons > div:first-child { display: none; }
+}
 ```
 
 You can customize a specific view using a CSS class named like the view model, but hyphen-separated:
 
 ```css
-.MvcAccount-Auth-SignInViewModel form > div > div:first-child { text-align: right; }
+.MvcAccount-Authentication-SignInViewModel h1 { }
 ```
 
 ## Views
