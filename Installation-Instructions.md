@@ -56,7 +56,7 @@ routes.MapCodeRoutes(
    settings: new CodeRoutingSettings {
       Configuration = new MvcAccount.AccountConfiguration {
          AccountRepositoryResolver = () => new MyAccountRepository(),
-         PasswordServiceResolver => () => new MvcAccount.Web.Security.SqlMembershipProviderPasswordService(MembershipPasswordFormat.Hashed)
+         PasswordServiceResolver => () => new MvcAccount.Web.Helpers.CryptoPasswordService()
       }
    }
 );
