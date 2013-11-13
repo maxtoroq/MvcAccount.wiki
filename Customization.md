@@ -2,7 +2,7 @@
 Use the [AccountConfiguration](http://maxtoroq.users.sourceforge.net/mvcaccount/library/?topic=html/Properties_T_MvcAccount_AccountConfiguration.htm) class to customize the behavior of MvcAccount. See the [Installation Instructions](Installation-Instructions#registration) for more info.
 
 ## CSS
-You can use the following CSS for responsive horizontal form layout:
+You can use the following CSS for a responsive horizontal form layout:
 
 ```css
 .MvcAccount form > div { display: table-row; }
