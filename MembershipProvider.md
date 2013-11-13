@@ -27,7 +27,7 @@ void RegisterRoutes(RouteCollection routes) {
 
    routes.MapCodeRoutes(
       baseRoute: "Account",
-      rootController: typeof(MvcAccount.Web.AccountController),
+      rootController: typeof(MvcAccount.AccountController),
       settings: new CodeRoutingSettings {
          EnableEmbeddedViews = true,
          Configuration = MvcAccountConfig
