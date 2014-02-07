@@ -21,6 +21,69 @@ You can use the following CSS for a responsive horizontal form layout:
 }
 ```
 
+In LESS syntax:
+```css
+.MvcAccount {
+   form {
+      > div {
+         display: table-row;
+
+         > div {
+            display: table-cell;
+            padding: 0 10px 15px 10px;
+         }
+
+         > div:first-child {
+            text-align: right;
+         }
+      }
+
+      label[for]:after { 
+         content: ":"; 
+      }
+      
+      .form-control { 
+         display: inline-block; 
+         width: auto; 
+      }
+
+      .btn-primary { 
+         margin-right: 5px; 
+      }
+   }
+}
+
+@media (max-width: 767px) {
+
+   .MvcAccount {
+      form {
+         .form-group {
+            margin-bottom: 15px;
+         }
+
+         > div {
+            display: block;
+
+            > div {
+               display: block;
+               padding: 0;
+            }
+
+            > div:first-child {
+               text-align: left;
+            }
+         }
+
+         > div.buttons {
+            > div:first-child { 
+               display: none; 
+            }
+         }
+      }
+   }
+}
+```
+
 You can customize a specific view using a CSS class named like the view model, but hyphen-separated:
 
 ```css
