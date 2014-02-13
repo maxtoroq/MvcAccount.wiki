@@ -13,4 +13,4 @@
 - [Translations](wiki/Translations)
 - [$ Donate](wiki/Donate)
 
-Using version 0.8.x ? Go to [this repo](https://github.com/maxtoroq/MvcAccount.v0.8)
+Using version 0.8.x ? Go to [this repo](https://github.com/maxtoroq/MvcAccount.0.8)
