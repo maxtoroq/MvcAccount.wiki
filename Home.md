@@ -9,7 +9,9 @@
   - [0.10](http://maxtoroq.users.sf.net/mvcaccount/library/0.10/)
   - [0.9](http://maxtoroq.users.sf.net/mvcaccount/library/0.9/)
 
-## Contribute
+## Get involved
+- [Ask for help](https://github.com/maxtoroq/MvcAccount/issues?labels=question&state=closed)
+- [Report an issue](https://github.com/maxtoroq/MvcAccount/issues?state=open)
 - [Translations](wiki/Translations)
 - [$ Donate](wiki/Donate)
 
