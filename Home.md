@@ -1,1 +1,1 @@
-## Documentation has moved [here →](https://github.com/maxtoroq/MvcAccount/tree/master/docs)
+## Documentation has moved [here →](https://github.com/maxtoroq/MvcAccount/tree/master/docs/README.md)
